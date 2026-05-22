@@ -1,0 +1,130 @@
+{
+  
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Kit Detergentes ECO",
+      "description": "Conjunto de detergentes concentrados para vidro, banheiro e cozinha. Limpa, desinfeta e desengordura com aroma fresco.",
+      "price": 18990 ,
+      "stars": 4.7,
+      "image": "/products/prod-11.webp"
+    },
+    {
+      "id": 2,
+      "name": "Perfume Masculino Armani",
+      "description": "Fragrância intensa e sofisticada com notas amadeiradas e toque de baunilha, perfeita para uso noturno.",
+      "price": 65500,
+      "stars": 4.9,
+      "image": "/products/prod-26.webp",
+      "ref": "destak"
+    },
+    {
+      "id": 3,
+      "name": "Massa Tagliatelle 1kg",
+      "description": "Pasta italiana de sêmola de trigo duro, com textura firme e sabor autêntico ideal para molhos cremosos.",
+      "price": 9.200,
+      "stars": 4.5,
+      "image": "/products/prod-3.webp"
+    },
+    {
+      "id": 4,
+      "name": "Creme Hidratante CeraVe",
+      "description": "Creme hidratante para pele seca a muito seca com 3 ceramidas e ácido hialurónico, sem perfume e de rápida absorção.",
+      "price": 22500,
+      "stars": 4.8,
+      "image": "/products/prod-4.webp",
+      "ref": "creme"
+    },
+    {
+      "id": 5,
+      "name": "Óleo Gourmet Premium",
+      "description": "Óleo vegetal premium para cozinhar e temperar, com sabor suave e alto rendimento em saladas e frituras.",
+      "price": 14900,
+      "stars": 4.4,
+      "image": "/products/prod-5.webp"
+    },
+    {
+      "id": 6,
+      "name": "Creme Hidratante ATL",
+      "description": "Creme hidratante para rosto e corpo com fórmula suave, indicado para pele sensível e de uso diário.",
+      "price": 13200,
+      "stars": 4.3,
+      "image": "/products/prod-6.webp"
+    },
+    {
+      "id": 7,
+      "name": "Creme Hidratante ATL",
+      "description": "Creme hidratante para rosto e corpo com fórmula suave, indicado para pele sensível e de uso diário.",
+      "price": 13200,
+      "stars": 4.3,
+      "image": "/products/prod-6.webp"
+    },
+    {
+      "id": 8,
+      "name": "Óleo de Cozinha Fula 1L",
+      "description": "Óleo de cozinha original de 1 litro, com sabor neutro e alto ponto de fumo para frituras e assados.",
+      "price": 11500,
+      "stars": 4.6,
+      "image": "/products/prod-7.webp"
+    },
+    {
+      "id": 9,
+      "name": "Óleo Vegetal Tropical",
+      "description": "Mistura de óleos naturais em embalagem premium, ideal para saladas, marinadas e receitas caseiras.",
+      "price": 15300,
+      "stars": 4.5,
+      "image": "/products/prod-8.webp"
+    },
+    {
+      "id": 10,
+      "name": "Óleo Vegetal Tropical",
+      "description": "Mistura de óleos naturais em embalagem premium, ideal para saladas, marinadas e receitas caseiras.",
+      "price": 15300,
+      "stars": 4.5,
+      "image": "/products/prod-8.webp"
+    },
+    {
+      "id": 11,
+      "name": "Pasta Espirais Nacional 1kg",
+      "description": "Macarrão espiral Nacional de trigo duro, com cozimento rápido e textura firme, ótimo para saladas e molhos.",
+      "price": 8700,
+      "stars": 4.2,
+      "image": "/products/prod-14.webp",
+      "ref": "destak2"
+
+    },
+    {
+      "id": 12,
+      "name": "Pack Óleos Vegetais Essenciais",
+      "description": "Conjunto de óleos vegetais de uso diário, com sabores neutro e versátil para toda a cozinha.",
+      "price": 16900,
+      "stars": 4.5,
+      "image": "/products/prod-15.webp"
+    },
+    {
+      "id": 13,
+      "name": "Pack Óleos Vegetais Essenciais",
+      "description": "Conjunto de óleos vegetais de uso diário, com sabores neutro e versátil para toda a cozinha.",
+      "price": 16900,
+      "stars": 4.5,
+      "image": "/products/prod-15.webp"
+    },
+    {
+      "id": 14,
+      "name": "Massa alimentar Espirais",
+      "description": "Massa alimentar Nacional, super qualidade e bom para cozinhas nacionais.",
+      "price": 900,
+      "stars": 4.5,
+      "image": "/products/prod-18.webp"
+    },
+    {
+      "id": 15,
+      "name": "Massa alimentar Espirais",
+      "description": "Massa alimentar Nacional, super qualidade e bom para cozinhas nacionais.",
+      "price": 900,
+      "stars": 4.5,
+      "image": "/products/prod-17.webp"
+    }
+  ]
+}
